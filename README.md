@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](HilbertEvolutionAlgebras.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![unsolved-science PR #4991](https://img.shields.io/badge/unsolved--science-PR%20%234991-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4991)
 
 This repository contains a standalone, from-first-principles Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization and independent Python verification resolving **Question 46** (*Hilbert evolution algebras*, `\label{q:hilbert}`) from:
 
